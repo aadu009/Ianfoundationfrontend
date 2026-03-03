@@ -10,7 +10,7 @@ const ServicesHero = ({ onExplore, onBook }) => {
                 {/* Background Image */}
                 <div className="absolute inset-0 z-0">
                     <motion.img
-                        src="/images/service s.avif"
+                        src="https://res.cloudinary.com/dzzhtglaj/image/upload/q_auto/f_auto/v1772446237/ian_cares_foundation/service_s.avif"
                         alt="Healing Hero"
                         className="w-full h-full object-cover brightness-110 contrast-120 saturate-120"
                         animate={{ scale: [1, 1.1, 1] }}

@@ -10,25 +10,25 @@ const GetInvolvedPage = () => {
             icon: <Hand className="w-10 h-10" />,
             title: 'Volunteer',
             description: 'Volunteer at our centre or events to make a direct impact.',
-            bgImage: '/images/volunteer.jpeg'
+            bgImage: 'https://res.cloudinary.com/dzzhtglaj/image/upload/q_auto/f_auto/v1772446240/ian_cares_foundation/volunteer.jpg'
         },
         {
             icon: <Heart className="w-10 h-10" />,
             title: 'Sponsor',
             description: 'Sponsor a recovery program to help those in need.',
-            bgImage: '/images/spoonsor.webp'
+            bgImage: 'https://res.cloudinary.com/dzzhtglaj/image/upload/q_auto/f_auto/v1772446238/ian_cares_foundation/spoonsor.webp'
         },
         {
             icon: <Megaphone className="w-10 h-10" />,
             title: 'Collaborate',
             description: 'Collaborate for awareness campaigns to spread the word.',
-            bgImage: '/images/Collaborate.jpeg'
+            bgImage: 'https://res.cloudinary.com/dzzhtglaj/image/upload/q_auto/f_auto/v1772525921/Collaborate_a3ukgr.jpg'
         },
         {
             icon: <Briefcase className="w-10 h-10" />,
             title: 'Partner',
             description: 'Offer CSR partnerships for social impact and community growth.',
-            bgImage: '/images/Partner.jpeg'
+            bgImage: 'https://res.cloudinary.com/dzzhtglaj/image/upload/q_auto/f_auto/v1772446147/ian_cares_foundation/Partner.jpg'
         }
     ];
 
@@ -42,7 +42,7 @@ const GetInvolvedPage = () => {
                     {/* Background Image */}
                     <div className="absolute inset-0 z-0">
                         <motion.img
-                            src="/images/image copy.png"
+                            src="https://res.cloudinary.com/dzzhtglaj/image/upload/q_auto/f_auto/v1772446216/ian_cares_foundation/image_copy.png"
                             alt="Get Involved Hero"
                             className="w-full h-full object-cover"
                             animate={{ scale: [1, 1.1, 1] }}

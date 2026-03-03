@@ -20,7 +20,7 @@ const Footer = () => {
                 <div className="md:col-span-5">
                     <div className="flex items-center gap-4 mb-8">
                         <img
-                            src="/images/logo.png"
+                            src="https://res.cloudinary.com/dzzhtglaj/image/upload/q_auto/f_auto/v1772446233/ian_cares_foundation/logo.png"
                             alt="Ian Cares Foundation Logo"
                             className="h-12 md:h-16 w-auto object-contain"
                         />
